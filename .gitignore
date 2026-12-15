@@ -2,3 +2,4 @@
 __pycache__/
 DataAnalytics-L1-CustomerSegmentation/data/Online Retail.xlsx
 DataAnalytics-L1-CustomerSegmentation/data/online_retail.csv
+DataAnalytics-L2-FraudDetection/data/creditcard.csv
